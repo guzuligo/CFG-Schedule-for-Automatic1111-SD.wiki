@@ -37,3 +37,14 @@ Scheduler applies more CFG in the begging allowing image to have the benefits of
 
 **Sub-Range:** How long to apply that blur.0=no blur. 100= all the way. 50 means it will devid the remaining time by half.
 
+## Blur Last
+Acts as anti-burn by making more noise (ETA) to the end processes.
+
+**Main Strength:** Strength of the blur-like effect.
+
+**Main Range:** How much of the time the effect sustained. 100% will make the effect take over.
+
+**Sub-Strength:** The more this is, the less blurry the result.
+
+**Sub-Range:** How long to sustain that blur. 0=no blur. 100= all the way. 50 means it will devid the remaining time by half. And then stops the effect.
+
