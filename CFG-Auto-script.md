@@ -18,7 +18,7 @@ The idea behind this scheduler is to apply more noise in the beginning.
 
 In img2img, this allows fixing the image before applying the CFG to it.
 
-**Main Strength:** Strength of noise. Acts as a blue. Technically increase ETA of Eular a.
+**Main Strength:** Strength of noise. Acts as a blur. Technically increase ETA of Eular a.
 
 **Main Range:** How long to apply the effect. 50 means 50% of the time then stops.
 
