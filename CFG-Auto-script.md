@@ -26,17 +26,6 @@ In img2img, this allows fixing the image before applying the CFG to it.
 
 **Sub-Range:** Keep at 50. The bigger the value, the less effect the CFG value affects the output.
 
-## Force At Start V1
-Scheduler applies more CFG in the begging allowing image to have the benefits of high CFG, yet outputting image without artifacts.
-
-**Main Strength:** CFG multiplier. The more this is, the more CFG value applied in the beginning.
-
-**Main Range:** How long to apply the effect. 50 means 50% of the time then stops.
-
-**Sub-Strength:** A blur to apply right after the strong CFG.
-
-**Sub-Range:** How long to apply that blur.0=no blur. 100= all the way. 50 means it will devid the remaining time by half.
-
 ## Blur Last
 Acts as anti-burn by making more noise (ETA) to the end processes.
 
@@ -48,3 +37,24 @@ Acts as anti-burn by making more noise (ETA) to the end processes.
 
 **Sub-Range:** How long to sustain that blur. 0=no blur. 100= all the way. 50 means it will devid the remaining time by half. And then stops the effect.
 
+## Force At Start V1
+Scheduler applies more CFG in the begging allowing image to have the benefits of high CFG, yet outputting image without artifacts.
+
+**Main Strength:** CFG multiplier. The more this is, the more CFG value applied in the beginning.
+
+**Main Range:** How long to apply the effect. 50 means 50% of the time then stops.
+
+**Sub-Strength:** A blur to apply right after the strong CFG.
+
+**Sub-Range:** How long to apply that blur.0=no blur. 100= all the way. 50 means it will devid the remaining time by half.
+
+## Force Allover
+This is supposed to shake all the image up causing a kind of cleaning up.
+
+**Main Strength:** Modification strength.
+
+**Main Range:** Shaking frequency. 100 is maximum
+
+**Sub-Strength:** CFG shift. CFG will increase if >50 and will decrease if <50
+
+**Sub-Range:** Fading of the effect. 100= no fading,  0= will fade to 0
